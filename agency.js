@@ -20,7 +20,7 @@ document.getElementById('enquiryForm')?.addEventListener('submit',event=>{
     `Budget: ${data.budget}`,
     `Requirements: ${data.details||'Please contact me to discuss.'}`
   ].join('\n');
-  const url='https://wa.me/6263138524?text='+encodeURIComponent(message);
+  const url='https://wa.me/916263138524?text='+encodeURIComponent(message);
   const status=document.getElementById('formStatus');
   status.textContent='Opening WhatsApp. Select the business contact and review your message before sending.';
   window.open(url,'_blank','noopener');
